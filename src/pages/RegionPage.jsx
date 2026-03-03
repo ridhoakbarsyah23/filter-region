@@ -222,7 +222,7 @@ export default function RegionPage() {
       {/* ================= MAIN ================= */}
       <main className="flex-1 flex flex-col overflow-y-auto">
 
-        <div className="px-24 py-8 text-sm border-b border-[#E5E7EB] bg-[#F8FAFC]">
+        <div className="breadcrumb px-24 py-8 text-sm border-b border-[#E5E7EB] bg-[#F8FAFC]">
           <span className="text-[#94A3B8]">Indonesia</span>
 
           {selectedProvince && (
